@@ -1,0 +1,38 @@
+[gd_scene load_steps=2 format=3 uid="uid://d3qac55suc4gr"]
+
+[ext_resource type="Script" path="res://script_HUD.gd" id="1_w87i8"]
+
+[node name="HUD" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_w87i8")
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -154.0
+offset_top = 21.0
+offset_right = 152.0
+offset_bottom = 48.0
+grow_horizontal = 2
+value = 60.0
+show_percentage = false
+
+[node name="txt_energy" type="RichTextLabel" parent="ProgressBar"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -42.0
+offset_top = 1.0
+offset_right = 44.0
+offset_bottom = 36.0
+grow_horizontal = 2
+bbcode_enabled = true
+text = "[center]Energy"
