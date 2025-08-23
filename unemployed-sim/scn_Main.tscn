@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://cgs8ka11hn3td"]
+[gd_scene load_steps=5 format=3 uid="uid://cgs8ka11hn3td"]
 
 [ext_resource type="Script" path="res://StateHandler.gd" id="1_ut04m"]
 [ext_resource type="PackedScene" uid="uid://d3qac55suc4gr" path="res://UI_HUD.tscn" id="2_n75gw"]
 [ext_resource type="Script" path="res://State.gd" id="3_t1b57"]
+[ext_resource type="PackedScene" uid="uid://db0w1i7lethdx" path="res://player.tscn" id="4_t1tf2"]
 
 [node name="HUD - main" type="Control" node_paths=PackedStringArray("default_state", "stateObjects")]
 layout_mode = 3
@@ -103,6 +104,18 @@ offset_top = -275.0
 offset_right = -938.0
 offset_bottom = -239.0
 text = "Use technology"
+
+[node name="Control" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Player" parent="." instance=ExtResource("4_t1tf2")]
+layout_mode = 1
+offset_left = 118.0
+offset_top = 90.0
+offset_right = 118.0
+offset_bottom = 90.0
 
 [connection signal="button_down" from="Main/Sleep" to="." method="_on_sleep_button_down"]
 [connection signal="button_down" from="Main/tech" to="." method="_on_tech_button_down"]

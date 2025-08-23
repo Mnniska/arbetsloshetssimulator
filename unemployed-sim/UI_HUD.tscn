@@ -11,15 +11,61 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_w87i8")
 
+[node name="lead_wahoo" type="RichTextLabel" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -318.0
+offset_top = 150.0
+offset_right = -81.0
+offset_bottom = 198.0
+grow_horizontal = 2
+scale = Vector2(2.98254, 8.24779)
+theme_override_font_sizes/normal_font_size = 30
+bbcode_enabled = true
+text = "[rainbow][wave]Found a lead!"
+
+[node name="clock" type="RichTextLabel" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -558.0
+offset_top = 15.0
+offset_right = -92.0
+offset_bottom = 135.0
+grow_horizontal = 2
+theme_override_font_sizes/normal_font_size = 30
+bbcode_enabled = true
+text = "Date:"
+
+[node name="txt_status2" type="RichTextLabel" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -562.0
+offset_top = 514.0
+offset_right = -96.0
+offset_bottom = 634.0
+grow_horizontal = 2
+theme_override_font_sizes/normal_font_size = 22
+bbcode_enabled = true
+text = "Sincere application: 40
+Mid application: 20
+Let AI goblin write it: 5"
+
 [node name="ProgressBar" type="ProgressBar" parent="."]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -154.0
-offset_top = 21.0
-offset_right = 152.0
-offset_bottom = 48.0
+offset_left = -477.0
+offset_top = 110.0
+offset_right = 471.0
+offset_bottom = 245.0
 grow_horizontal = 2
 value = 60.0
 show_percentage = false
@@ -29,10 +75,71 @@ layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -42.0
+offset_left = -196.0
 offset_top = 1.0
-offset_right = 44.0
-offset_bottom = 36.0
+offset_right = 197.0
+offset_bottom = 135.0
 grow_horizontal = 2
+theme_override_font_sizes/normal_font_size = 40
 bbcode_enabled = true
-text = "[center]Energy"
+text = "[center]Energy:"
+
+[node name="txt_status" type="RichTextLabel" parent="ProgressBar"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -152.0
+offset_top = 85.0
+offset_right = 314.0
+offset_bottom = 205.0
+grow_horizontal = 2
+theme_override_font_sizes/normal_font_size = 30
+bbcode_enabled = true
+text = "hi"
+
+[node name="add 5" type="Button" parent="."]
+layout_mode = 0
+offset_left = 1006.0
+offset_top = 296.0
+offset_right = 1124.0
+offset_bottom = 369.0
+text = "Add 5 energy"
+
+[node name="remove 5" type="Button" parent="."]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 291.0
+offset_right = 165.0
+offset_bottom = 364.0
+text = "Remove 5 energy"
+
+[node name="btn_scroll" type="Button" parent="."]
+layout_mode = 0
+offset_left = 392.0
+offset_top = 466.0
+offset_right = 527.0
+offset_bottom = 539.0
+text = "Scroll LonkedOn"
+
+[node name="btn_chill" type="Button" parent="."]
+layout_mode = 0
+offset_left = 549.0
+offset_top = 468.0
+offset_right = 684.0
+offset_bottom = 541.0
+text = "Check mail"
+
+[node name="btn_sleep" type="Button" parent="."]
+layout_mode = 0
+offset_left = 698.0
+offset_top = 466.0
+offset_right = 833.0
+offset_bottom = 539.0
+text = "Sleep"
+
+[connection signal="pressed" from="add 5" to="." method="_on_add_5_pressed"]
+[connection signal="pressed" from="remove 5" to="." method="_on_remove_5_pressed"]
+[connection signal="pressed" from="btn_scroll" to="." method="_on_btn_scroll_pressed"]
+[connection signal="pressed" from="btn_chill" to="." method="_on_btn_chill_pressed"]
+[connection signal="pressed" from="btn_sleep" to="." method="_on_btn_sleep_pressed"]
